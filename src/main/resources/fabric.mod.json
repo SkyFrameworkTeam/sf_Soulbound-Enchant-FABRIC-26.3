@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "soulbound",
+	"version": "${version}",
+	"name": "Soulbound",
+	"description": "Añade el encantamiento Soulbound: cualquier arma, herramienta o pieza de armadura encantada se queda contigo al morir y vuelve al reaparecer, esté o no equipada.",
+	"authors": [
+		"SkyFramework Team"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "All-Rights-Reserved",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.skyframework.soulbound.SoulboundMod"
+		]
+	},
+	"mixins": [
+		"soulbound.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

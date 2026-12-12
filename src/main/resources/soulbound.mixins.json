@@ -1,0 +1,11 @@
+{
+	"required": true,
+	"package": "com.skyframework.soulbound.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"InventoryDropAllMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
