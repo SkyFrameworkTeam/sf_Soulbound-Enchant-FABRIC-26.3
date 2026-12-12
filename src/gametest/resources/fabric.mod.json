@@ -1,0 +1,10 @@
+{
+	"schemaVersion": 1,
+	"id": "soulbound-gametest",
+	"version": "1.0.0",
+	"environment": "*",
+	"entrypoints": {
+		"fabric-gametest": ["com.skyframework.soulbound.gametest.SoulboundGameTests"]
+	},
+	"depends": {"soulbound": "*"}
+}
