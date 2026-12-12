@@ -7,7 +7,9 @@ I use AI as a programming assistant, and I want that to be stated clearly.
 - Define the requirements and acceptance criteria for every feature and fix.
 - Test it on my server (Cobblemon / Cobbleverse, Minecraft 1.21.1) and report what fails.
 - Review the changes before they are built and released.
-- Write part of the code myself. TODO(Javi): list the parts or files you wrote by hand.
+- Write code myself. I wrote a lot of the code by hand; much of it was later corrected, cleaned up or rewritten
+  with Claude's help, so the current files mix my code and AI-written code and I can't point to exact lines that
+  are only mine.
 
 ## What the AI does
 Claude (Anthropic's model, used through Claude Code) assists me by writing, cleaning up and refactoring code from my
