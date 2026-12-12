@@ -1,0 +1,55 @@
+{
+	"values": [
+		"#minecraft:enchantable/armor",
+		"#minecraft:enchantable/weapon",
+		"#minecraft:enchantable/mining",
+		"#minecraft:enchantable/bow",
+		"#minecraft:enchantable/crossbow",
+		"#minecraft:enchantable/trident",
+		"#minecraft:enchantable/mace",
+		"#minecraft:enchantable/fishing",
+		"#minecraft:enchantable/durability",
+		"minecraft:shield",
+		"minecraft:elytra",
+		{
+			"id": "#c:tools",
+			"required": false
+		},
+		{
+			"id": "#c:armors",
+			"required": false
+		},
+		{
+			"id": "#c:tools/melee_weapon",
+			"required": false
+		},
+		{
+			"id": "#c:tools/ranged_weapon",
+			"required": false
+		},
+		{
+			"id": "#c:tools/mining_tool",
+			"required": false
+		},
+		{
+			"id": "#c:tools/shield",
+			"required": false
+		},
+		{
+			"id": "#c:tools/bow",
+			"required": false
+		},
+		{
+			"id": "#c:tools/crossbow",
+			"required": false
+		},
+		{
+			"id": "#c:tools/spear",
+			"required": false
+		},
+		{
+			"id": "#c:tools/mace",
+			"required": false
+		}
+	]
+}
